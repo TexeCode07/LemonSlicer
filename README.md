@@ -1,3 +1,3 @@
 # LemonSlicer
-lemon slicer with stepper motor
-08-09-23 build lemon slicer with multiple motor including stepper motor, tb6600 stepper driver, BO motor, fritzing schematic and ring wled , alll thing works in sequence arduino ide used
+Lemon slicer build with multiple stepper motor, tb6600 stepper driver, BO motor, and limit switch, proximity sensor, ring wled for user indication. Fritzing schematic, all thing running in sequence code based on arduino.   
+Date: 08-09-23
